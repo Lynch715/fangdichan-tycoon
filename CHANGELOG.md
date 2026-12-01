@@ -1,3 +1,7 @@
+## 2026-12-01 · Codex · GitHub Pages 游戏购买公告
+
+- 游戏入口显示购买公告，访客可关闭或在当前浏览器选择以后不再弹出。
+
 ## 2026-11-09 · Codex · 发布新开局平衡修订并完成隔离验收（PR #5）
 
 - **做了什么**：将claude/friendly-balance上的新开局平衡修订提交为2b5561c，经[PR #5](https://github.com/Lynch715/fangdichan-tycoon/pull/5)合并main（55640213），GitHub Pages测试、构建和部署成功。发布前发现并修正开局页默认选项遗漏balance:2的问题：不切换模式/难度，直接开始经营也启用新修订。按清单仅提交18个文件，删除已确认的stale-maintenance-lock，上级output探针未入库。
